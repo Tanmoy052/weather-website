@@ -1,7 +1,7 @@
 {
   "name": "Weather Website",
   "short_name": "Weather",
-  "description": "Premium weather application",
+  "description": "Weather Website - Accurate forecasts and weather alerts",
   "theme_color": "#0f172a",
   "background_color": "#0f172a",
   "display": "standalone",
