@@ -81,7 +81,7 @@ CLIENT_URL=http://localhost:3000
 **Client (.env)**:
 
 ```
-VITE_API_URL=http://localhost:5000/api
+VITE_API_URL=https://weather-website-ne2k.onrender.com/api
 ```
 
 4. Start MongoDB locally or use MongoDB Atlas
@@ -95,7 +95,7 @@ npm run dev
 The app will be available at:
 
 - Frontend: http://localhost:3000
-- Backend: http://localhost:5000
+- Backend: https://weather-website-ne2k.onrender.com
 
 ## Deployment
 
@@ -107,6 +107,7 @@ The app will be available at:
 4. Set **Build Command** to `npm install`.
 5. Set **Start Command** to `npm start`.
 6. Add Environment Variables from your server `.env`.
+7. Your API will be live at: `https://weather-website-ne2k.onrender.com/api`
 
 ### Frontend (Vercel)
 

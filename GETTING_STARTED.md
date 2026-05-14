@@ -30,6 +30,7 @@ cd ..
 ```
 
 Or use the convenience script:
+
 ```bash
 npm run install:all
 ```
@@ -63,10 +64,16 @@ CLIENT_URL=http://localhost:3000
 
 #### Client Configuration (`client/.env`)
 
-Already created - no changes needed for local development:
+For local development:
 
 ```env
 VITE_API_URL=http://localhost:5000/api
+```
+
+For production (using your Render API):
+
+```env
+VITE_API_URL=https://weather-website-ne2k.onrender.com/api
 ```
 
 ### 4. Set Up MongoDB
@@ -92,18 +99,21 @@ npm run dev
 ```
 
 This will start:
+
 - Backend server on http://localhost:5000
 - Frontend on http://localhost:3000
 
 #### Start Servers Separately
 
 **Backend only:**
+
 ```bash
 cd server
 npm run dev
 ```
 
 **Frontend only:**
+
 ```bash
 cd client
 npm run dev
@@ -119,16 +129,19 @@ npm run dev
 ## 🐛 Troubleshooting
 
 ### Issue: API Key Not Working
+
 - Make sure your OpenWeatherMap API key is activated (can take 10-15 minutes)
 - Double-check that you copied the key correctly
 - Try the One Call API 3.0 if you have issues
 
 ### Issue: MongoDB Connection Failed
+
 - Make sure MongoDB is running locally
 - Check your connection string in `server/.env`
 - Verify IP whitelisting if using MongoDB Atlas
 
 ### Issue: Port Already in Use
+
 - Change the port in `server/.env` (PORT variable)
 - Or kill the process using the port:
   ```bash
@@ -138,6 +151,7 @@ npm run dev
   ```
 
 ### Issue: Dependencies Not Installing
+
 - Delete `node_modules` folders and `package-lock.json`
 - Run `npm cache clean --force`
 - Try installing again
@@ -145,6 +159,7 @@ npm run dev
 ## 📱 Features Available
 
 ### Current Weather
+
 - Temperature display (C/F toggle)
 - Feels like temperature
 - Humidity, pressure, visibility
@@ -154,17 +169,20 @@ npm run dev
 - Air Quality Index (AQI)
 
 ### Forecasts
+
 - Hourly forecast (48 hours)
 - 7-day daily forecast
 - Sunrise & sunset times
 - Rain probability
 
 ### Location
+
 - GPS location detection
 - City search with autocomplete
 - Search history tracking
 
 ### UI/UX
+
 - Premium glassmorphism design
 - Dynamic weather backgrounds
 - Smooth animations & transitions
