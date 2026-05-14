@@ -8,8 +8,9 @@ const startServer = async () => {
     await connectDB();
 
     const server = app.listen(env.port, () => {
+      const baseUrl = process.env.RENDER_EXTERNAL_URL || `http://localhost:${env.port}`;
       logger.info(`🚀 Server running in ${env.nodeEnv} mode on port ${env.port}`);
-      logger.info(`📍 API Health: http://localhost:${env.port}/api/health`);
+      logger.info(`📍 API Health: ${baseUrl}/api/health`);
     });
 
     const gracefulShutdown = async (signal) => {
