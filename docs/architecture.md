@@ -1,8 +1,8 @@
-# Weather Platform Architecture
+# Weather Website Architecture
 
 ## Overview
 
-This weather platform is built as a production-grade MERN stack application with enterprise-grade architecture, security, and performance optimizations.
+This weather website is built as a production-grade MERN stack application with enterprise-grade architecture, security, and performance optimizations.
 
 ## Tech Stack
 

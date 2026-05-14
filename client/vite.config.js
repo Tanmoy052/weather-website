@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.ico', 'robots.txt'],
+      includeAssets: ['weather.ico', 'robots.txt'],
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
         runtimeCaching: [
@@ -28,7 +28,7 @@ export default defineConfig({
         ],
       },
       manifest: {
-        name: 'Weather Platform',
+        name: 'Weather Website',
         short_name: 'Weather',
         description: 'Premium weather application',
         theme_color: '#0f172a',

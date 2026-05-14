@@ -1,5 +1,5 @@
 {
-  "name": "Weather Platform",
+  "name": "Weather Website",
   "short_name": "Weather",
   "description": "Premium weather application",
   "theme_color": "#0f172a",
@@ -9,7 +9,7 @@
   "start_url": "/",
   "icons": [
     {
-      "src": "/favicon.ico",
+      "src": "/weather.ico",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/x-icon"
     }

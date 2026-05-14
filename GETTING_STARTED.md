@@ -1,6 +1,6 @@
-# 🚀 Getting Started - Weather Platform
+# 🚀 Getting Started - Weather Website
 
-Follow these steps to set up and run the premium weather platform.
+Follow these steps to set up and run the premium weather website.
 
 ## 📋 Prerequisites
 

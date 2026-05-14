@@ -76,19 +76,7 @@ export function IntelligenceDashboard({
   onSetAlertSensitivity,
   onSetAqiSensitivity,
 }) {
-  if (!decision?.normalized) {
-    return (
-      <div className="glass-card p-8 text-center border border-white/5">
-        <Brain className="w-8 h-8 text-slate-700 mx-auto mb-3" />
-        <p className="text-sm text-slate-500">
-          No planning insights available for this location.
-        </p>
-      </div>
-    );
-  }
-
-  const { impact, domainInsights, recommendations, summary, comfortNow } =
-    decision;
+  const { impact, domainInsights, summary, comfortNow } = decision || {};
 
   // Precompute for performance
   const commuteActions = useMemo(
@@ -109,6 +97,17 @@ export function IntelligenceDashboard({
       .filter(Boolean)
       .slice(0, 3);
   }, [summary]);
+
+  if (!decision?.normalized) {
+    return (
+      <div className="glass-card p-8 text-center border border-white/5">
+        <Brain className="w-8 h-8 text-slate-700 mx-auto mb-3" />
+        <p className="text-sm text-slate-500">
+          No planning insights available for this location.
+        </p>
+      </div>
+    );
+  }
 
   return (
     <motion.section
