@@ -75,7 +75,8 @@ MONGODB_URI=mongodb://localhost:27017/weather
 JWT_SECRET=your-super-secret-jwt-key
 JWT_REFRESH_SECRET=your-super-secret-refresh-key
 WEATHER_API_KEY=your-weather-api-key
-CLIENT_URL=http://localhost:3000
+CLIENT_URL=https://weather-website-three-mu.vercel.app
+CORS_ORIGIN=https://weather-website-three-mu.vercel.app
 ```
 
 **Client (.env)**:

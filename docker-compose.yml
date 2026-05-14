@@ -1,4 +1,4 @@
-version: '3.8'
+version: "3.8"
 
 services:
   mongodb:
@@ -25,6 +25,8 @@ services:
       - MONGODB_URI=mongodb://admin:password123@mongodb:27017/weather?authSource=admin
       - JWT_SECRET=your-super-secret-jwt-key-change-in-production
       - WEATHER_API_KEY=your-weather-api-key
+      - CORS_ORIGIN=https://weather-website-three-mu.vercel.app
+      - CLIENT_URL=https://weather-website-three-mu.vercel.app
     depends_on:
       - mongodb
     volumes:
