@@ -97,6 +97,27 @@ The app will be available at:
 - Frontend: http://localhost:3000
 - Backend: http://localhost:5000
 
+## Deployment
+
+### Backend (Render)
+
+1. Create a new Web Service on Render.
+2. Connect your GitHub repository.
+3. Set **Root Directory** to `server`.
+4. Set **Build Command** to `npm install`.
+5. Set **Start Command** to `npm start`.
+6. Add Environment Variables from your server `.env`.
+
+### Frontend (Vercel)
+
+1. Create a new project on Vercel.
+2. Connect your GitHub repository.
+3. Set **Root Directory** to `client`.
+4. Set **Framework Preset** to `Vite`.
+5. Set **Build Command** to `npm run build`.
+6. Set **Output Directory** to `dist`.
+7. Add Environment Variable: `VITE_API_URL` (the URL of your Render backend API).
+
 ## Architecture
 
 ### Frontend Structure
