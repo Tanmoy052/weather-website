@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Weather Search - OpenCage Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="search-container">
+      <h1>Weather Search</h1>
+      <div class="search-container">
+        <input
+          type="text"
+          id="location-input"
+          placeholder="Search city, town, village..."
+          autocomplete="off"
+        />
+        <input
+          type="password"
+          id="api-key-input"
+          placeholder="Enter OpenCage API Key..."
+          style="
+            margin-top: 10px;
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+          "
+        />
+        <div id="dropdown" class="dropdown"></div>
+      </div>
+      <div id="weather-result" class="weather-result hidden">
+        <h2 id="location-name"></h2>
+        <div class="weather-info">
+          <span id="temperature"></span>
+          <span id="description"></span>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
